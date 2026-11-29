@@ -1,0 +1,19 @@
+{
+  "version": "1.0.34",
+  "notes": "Windows desktop installer (MSI and NSIS). Installed apps update automatically.",
+  "pub_date": "2026-11-29T02:21:46.970Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWtQdlAwcjhFVkttVUozWFUwYkRPUCtJWXR3QStZNGRXREtDSEp3aENyZGltRVdYbHNKd3h6SkJtZ3ROeEVxaFVRQjQ4SWplK3VrdUZlT3JqeS81WmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4OTAwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM0ClRVaUZEQWZlV0RxVmcyQ05ZcTNmQ20vclNlck9zQmF0OWIrTkRPay9nK25hd0d6aHlHOGM5QlNhSEVka2RVWUtFMnpEY2RZaHIzcjl5dDZaamhsVURRPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.34/Optimus.WORQBOX_1.0.34_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWtQdlAwcjhFVkttVUozWFUwYkRPUCtJWXR3QStZNGRXREtDSEp3aENyZGltRVdYbHNKd3h6SkJtZ3ROeEVxaFVRQjQ4SWplK3VrdUZlT3JqeS81WmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4OTAwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM0ClRVaUZEQWZlV0RxVmcyQ05ZcTNmQ20vclNlck9zQmF0OWIrTkRPay9nK25hd0d6aHlHOGM5QlNhSEVka2RVWUtFMnpEY2RZaHIzcjl5dDZaamhsVURRPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.34/Optimus.WORQBOX_1.0.34_x64-setup.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWt3TFlxTTAyS3M0SWFCVlU4K2NTZUVRRWU1U3BvVnNUZFBsTXpUVmZONUFFYW1SMS8zWCtpd1FqcWU1cUNhaTFVUEhCY2R6RFhNSTArWU1vK1lRa1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4OTAwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4zNF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjM0CjB0cUw3cVprOWgyK2krbml1c0M1dXFKaGE5bUFQQUpjak1EeEZicVNOWVpieU1xL2Zyd3BUb3NzZXBFcFdEYWl4aDNKeFhyNDVVdmRUOW9ObkVzUkFRPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.34/Optimus.WORQBOX_1.0.34_x64_en-US.msi"
+    }
+  }
+}
