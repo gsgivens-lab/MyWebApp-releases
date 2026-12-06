@@ -1,19 +1,19 @@
 {
-  "version": "1.0.63",
+  "version": "1.0.64",
   "notes": "Windows desktop installer (MSI and NSIS). Installed apps update automatically.",
-  "pub_date": "2026-12-06T16:49:27.387Z",
+  "pub_date": "2026-12-06T17:23:31.427Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWcwVEp4ZUpkTzQ5UmlJS1NDakRaL0MxcXh6ZUphL040aUdMNjBxNzJ0NitudXY0TFE4dzVJNWt3VUQ0YmRaMFNLdktrMDkxZmt1T2JLOUtMUmJZcEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1NzYyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC42M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYzCmpmNmN3YTFYNmlSUHN2K0kreG9KdXdWbCtiRUFjbmVISEtXb3c3WkttVzFWRVJVSHA4NmVLbnplUGVGRUpZd0kvNzJTTXBTV2lhRFhBY1NsaDMrWkRnPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.63/Optimus.WORQBOX_1.0.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWg1NDJCa3YwNUUwaXhHRmNRTStpQ1prdXo1eEJKZm9lVFdmMzZhSzlxUHR3bVlSTk43OTc2MGY2NVQ0clc3YVRoaTE5NVZxZ3NXSVU3RlBKMFpvU1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc3ODA1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC42NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjY0ClExZmU2dDhmcEY4bTJRbTRLSGRCR2ttTjNGVWNPdmVkcjU2UXhjeHB1VzY0K0lRbFUxdEtoYjhSb0l6aThwUnpLb2hGTno1cXhFbGpHUlhVckx3T0NBPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.64/Optimus.WORQBOX_1.0.64_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWcwVEp4ZUpkTzQ5UmlJS1NDakRaL0MxcXh6ZUphL040aUdMNjBxNzJ0NitudXY0TFE4dzVJNWt3VUQ0YmRaMFNLdktrMDkxZmt1T2JLOUtMUmJZcEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1NzYyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC42M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjYzCmpmNmN3YTFYNmlSUHN2K0kreG9KdXdWbCtiRUFjbmVISEtXb3c3WkttVzFWRVJVSHA4NmVLbnplUGVGRUpZd0kvNzJTTXBTV2lhRFhBY1NsaDMrWkRnPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.63/Optimus.WORQBOX_1.0.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWg1NDJCa3YwNUUwaXhHRmNRTStpQ1prdXo1eEJKZm9lVFdmMzZhSzlxUHR3bVlSTk43OTc2MGY2NVQ0clc3YVRoaTE5NVZxZ3NXSVU3RlBKMFpvU1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc3ODA1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC42NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjY0ClExZmU2dDhmcEY4bTJRbTRLSGRCR2ttTjNGVWNPdmVkcjU2UXhjeHB1VzY0K0lRbFUxdEtoYjhSb0l6aThwUnpLb2hGTno1cXhFbGpHUlhVckx3T0NBPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.64/Optimus.WORQBOX_1.0.64_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXRWWnJ3c2JZd0FZTGcyWnlTN2J0c0lZd0dhTmFYQWltQkQ3OGg0aU92QlNiVm9Rb0pkdEp0MFpBdmZpbCtRdC9SV1MzUFFwSmQ4b3UyY08yQXZpTUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1NzYyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC42M194NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjYzCktmZnpLMVFVRGk2UE9vdGlkcEJva3YvaStFa25QNThqOU9veTUyekh6Mm92VmVPQ2RuSkh3SHJ0L0hqYXNtdmorVnpwd09oR1kvSjY2SFJhTFZwR0RRPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.63/Optimus.WORQBOX_1.0.63_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXZnTVQ3aDJXWk5JNnpxaWxDQ1VHb3psMnhUVTFzYVlETEVlbFNweGMrYVJ6cmtoZTNlK2JMamhDVEJMM3BoZWtWZFBHZU1vczhaNjNFcTR4NGJoM0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc3ODA1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC42NF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjY0ClBycUlFaFNQUzN2dGpvcVhlN2o2QWU5MlNPa0pKWUhGNnNyeWF2NnFqRi9qRjlVZFBLRUVTeVBKbW9sWVM2WWJCUFVNYkJTTjA5ai9xVFREME41YUFBPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.64/Optimus.WORQBOX_1.0.64_x64_en-US.msi"
     }
   }
 }
