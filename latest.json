@@ -1,19 +1,19 @@
 {
-  "version": "1.0.85",
-  "notes": "Fix: the selected row's white outline is now complete on all four sides in the SEQUENCE GRID. Before, only the bottom edge was visible.\nCause: the ring was an inset shadow, and the row's step cells fill its box and paint over it — only the sliver under the last cell showed. It is now an overlay drawn above the cells.\nNothing else changed: the row is still transparent, cells keep their normal dark look, and lit steps stay light grey.",
-  "pub_date": "2026-12-08T20:00:18.802Z",
+  "version": "1.0.86",
+  "notes": "Hits on the SEQUENCE GRID now show the colour of the pad they belong to — a green chop lights green, an orange pad lights orange, instead of everything being light grey.\nPads with no colour (or the stock grey) keep the original light-grey cap, so the grid only gets colourful where you coloured it.\nThe hit's border, glow, nudge outline and live-hit flash follow the same pad colour.",
+  "pub_date": "2026-12-08T20:23:35.573Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJyT2xmMGxGbE9IeVgxdlZvVEVVdVo5RVZtcnpWRmUvL2NDZ3ZsaWtoVkx6Mm5zckJ5ZVBCOHNqSTJsbDhiRTRwa3NQL1B2d0RXQVROU1dBaHcyOWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYwMDExCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg1Ck10dlpNc1dzRTdoaGsyNFh3RlpTV0VqSk03Zld6R01lbU5TZ0htNUd3ZFBNYk5hMXJTNWdTM3pwT0ViZ0QvMTZFd3grd3RFUDRSZXhQZ1RuZjQ0ckJnPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.85/Optimus.WORQBOX_1.0.85_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdDQ1U1RGRaalpzTXkrdHIvV3YyVVJlMERWLy9ZRm8wdG8yY0xqaE85ZXJIc0lHaU1XVS84SXlPL2hFNjVoa2lPTWYremxITjBqeVlUZ2grSkt2YWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYxNDA5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg2ClJpT3VzK0RoOVJXTzF1M0xBY3Qwem16UE1BMXJUb2tYZXlKaU1oVW9FNmZaNzNmVGRNK3R3VXZSbzRjTkZVUXdwZmxPTGt2MXY3YjJLT2x1bnd6aUNBPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.86/Optimus.WORQBOX_1.0.86_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJyT2xmMGxGbE9IeVgxdlZvVEVVdVo5RVZtcnpWRmUvL2NDZ3ZsaWtoVkx6Mm5zckJ5ZVBCOHNqSTJsbDhiRTRwa3NQL1B2d0RXQVROU1dBaHcyOWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYwMDExCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg1Ck10dlpNc1dzRTdoaGsyNFh3RlpTV0VqSk03Zld6R01lbU5TZ0htNUd3ZFBNYk5hMXJTNWdTM3pwT0ViZ0QvMTZFd3grd3RFUDRSZXhQZ1RuZjQ0ckJnPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.85/Optimus.WORQBOX_1.0.85_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdDQ1U1RGRaalpzTXkrdHIvV3YyVVJlMERWLy9ZRm8wdG8yY0xqaE85ZXJIc0lHaU1XVS84SXlPL2hFNjVoa2lPTWYremxITjBqeVlUZ2grSkt2YWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYxNDA5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg2ClJpT3VzK0RoOVJXTzF1M0xBY3Qwem16UE1BMXJUb2tYZXlKaU1oVW9FNmZaNzNmVGRNK3R3VXZSbzRjTkZVUXdwZmxPTGt2MXY3YjJLT2x1bnd6aUNBPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.86/Optimus.WORQBOX_1.0.86_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWxzVnc2ZHdVN1lkWWliYnNOeXkxT2g0ODFPZnZtWXphZHlTYUZtMGFwWk9vZGRWeUFnNVpram5sZmpvUlI0SkFSTmxVOFo5bEJHcXYrTEFKKzZ1dEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYwMDExCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44NV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjg1CnBTTi9GVGtwYmZYSm9WQ0I4NUsrc1hSYW55QzdpR1lVN3JKZEF5cUxJeXRnN2tONVJNZTFkSWRLVGkzM0MrTHk3bVZiM00wMW8xTlAwNUNiWVFLUUR3PT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.85/Optimus.WORQBOX_1.0.85_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJId0xycVUvVm5WMk9IYUhEZmdXWkQxRWd4bWhjdDllVEt5Q1ZSRm0vQ3ZNOWQzMEtvaFFRZXZsNlhZVk5HclhGeDFLaTEzdTVtcHFseGdFZjd5WGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzYxNDA5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44Nl94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjg2CktIZzBZUEcvYm82MWZKRVNNbEROemJhLzU1WURuVTJWSkxoQmJLaHlLd2tVRmk4QkRsbklla25PODB3NFdRQmtYU2xoWERWUXZjMHAyZTBvMlhkNEJRPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.86/Optimus.WORQBOX_1.0.86_x64_en-US.msi"
     }
   }
 }
