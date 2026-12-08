@@ -1,19 +1,19 @@
 {
-  "version": "1.0.83",
-  "notes": "TRIM's DE-DRUM now has a strength slider right beside the button (×0.4 to ×3.0, default ×1.0) and it is remembered on your device.\nLower keeps more of the body, higher strips more drums: measured on the lo-fi loop, ×0.5 removed 41% of the percussive energy (transients −45%) while ×3.0 removed 68% (transients −77%).\nThe TRIM toolbar wraps onto a second row on narrow windows so the new control can never push CROP or RESET out of reach.",
-  "pub_date": "2026-12-08T17:09:18.177Z",
+  "version": "1.0.84",
+  "notes": "The selected pad's row in the SEQUENCE GRID is no longer filled in — the grid stays transparent — and the row is outlined in white.\nThe row's cells keep their normal dark look, lit steps stay light grey, and the pad label glows white so you can still see which sound you are editing.\nThe drag-selected cells are outlined white too, so the whole selection reads as one white outline instead of a solid block.",
+  "pub_date": "2026-12-08T18:52:53.594Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpRek1hY2tKT2ZRcVhmTEhIYll1WUNIOU82Y1hoaVV2S3FzWEJrK2pORWJ2RWpPL2tUUmsrQ25WY29ZKy96RUxGTUR6NGUwNkQ4UGlWNnh0aHBJQmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ5NzUwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgzCkN1bFlKdmJmdEVsRjh5YXFna25wRjNsQ1dqN2tuVWpmdGVoQnh5REFQemVLcWs1OFIrS2RWTEU2Q2k5N05Cd0x4a3FWbW5RdHZ3VlpMWis3VHBrMUN3PT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.83/Optimus.WORQBOX_1.0.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXQvS0djcHVPeWNsQWk4SGhHYWUyNTVzZEEydy9YNWZHZXNpUm8zZUp2MmliN3VHcyt5WWU2eHJxekkzWlgzL3ZocFlYUWU3QTFvVndOZzd2NXZVVFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU1OTY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg0ClBKR0xyVWJydFNWSjJXZGF3c0lxMmNCSlFHMlVIZ25XNysySXExVUdlZHNuYml3SE9XUnBJdW1NMktIQTFSTnZ5TWpmZUxiUjRVTkNrNXNmd25BR0J3PT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.84/Optimus.WORQBOX_1.0.84_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpRek1hY2tKT2ZRcVhmTEhIYll1WUNIOU82Y1hoaVV2S3FzWEJrK2pORWJ2RWpPL2tUUmsrQ25WY29ZKy96RUxGTUR6NGUwNkQ4UGlWNnh0aHBJQmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ5NzUwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjgzCkN1bFlKdmJmdEVsRjh5YXFna25wRjNsQ1dqN2tuVWpmdGVoQnh5REFQemVLcWs1OFIrS2RWTEU2Q2k5N05Cd0x4a3FWbW5RdHZ3VlpMWis3VHBrMUN3PT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.83/Optimus.WORQBOX_1.0.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXQvS0djcHVPeWNsQWk4SGhHYWUyNTVzZEEydy9YNWZHZXNpUm8zZUp2MmliN3VHcyt5WWU2eHJxekkzWlgzL3ZocFlYUWU3QTFvVndOZzd2NXZVVFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU1OTY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg0ClBKR0xyVWJydFNWSjJXZGF3c0lxMmNCSlFHMlVIZ25XNysySXExVUdlZHNuYml3SE9XUnBJdW1NMktIQTFSTnZ5TWpmZUxiUjRVTkNrNXNmd25BR0J3PT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.84/Optimus.WORQBOX_1.0.84_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXVoT3dMeFBTdTJJTDJHWnJSZGh5a3RLU2hlN29lTEFvVlJ6dlBsYzdHV2FFd0sxbjM5UjZ4OW5maks1cHhnREpYaXUyYmJlSUc2bGJGNEVXbXRGMlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ5NzUwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44M194NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjgzCnZVNHhrZmk2V2V2amg5ekI4WVFYZjNMc05hMW5ZSzkxNXBibUxwZHdKVG55aFlIUkx3bS9oSkZObC8rQ0ZxbXdQUGU4N0pIcEVkTzNITUl5TmwzcERRPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.83/Optimus.WORQBOX_1.0.83_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWw3ZUdRZitXT0NKamJJZGt0SERHYnI4SW05eHNFTmhaZXdhVDdZQktLdFgzL3dwUXI3RitqS0xaWWxLUXR3M2NHdWtJbmVYVjh4Sk5WbkUyaE1NTFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzU1OTY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44NF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjg0CnowbU80TjJSYUwybEJmMHRPUk1UYm9RNUhYS0lIY0dTK2oza3YrVm43U2g4TForLzY3Q05Fb1d6b0pza3lUZTQ2ZWRDcHJZK21mbk9IRnlsSDVyaER3PT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.84/Optimus.WORQBOX_1.0.84_x64_en-US.msi"
     }
   }
 }
