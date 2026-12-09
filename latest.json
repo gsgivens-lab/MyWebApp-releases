@@ -1,19 +1,19 @@
 {
-  "version": "1.0.89",
-  "notes": "Hitting the VOICE LIMIT now tells you what it is and what to do: a toast with a TIP button opens the fixes instead of a message that just blinked away.\nThe fixes are concrete: raise POLYPHONY (up to 64), shorten ringing pads so they free their voice, set the busy bank to CUT, spread stacked hits a step apart, or print a busy part onto one pad.\nA project that outgrows the cloud sample limit now announces it once, and the too-large banner gained a WHAT TO DO button with the same kind of list: trim before saving, purge unused samples, fewer layers, drop old versions.",
-  "pub_date": "2026-12-09T02:21:45.228Z",
+  "version": "1.0.90",
+  "notes": "All 8 banks can now leave on their own output pair: MIXER ▸ OUT sends each bank to MAIN, 1/2, 3/4 … 15/16, so a DAW or interface records the banks as separate channels — no stem export needed, and OWB-12 MASTER still exports stems when you want them.\nEvery bank keeps its own EQ, pan, volume and effects on that output, a TONE button lets you find the channel in the DAW, and SETTINGS ▸ OUTPUT can force the pair count for interfaces that report fewer channels than they have.\nEFFECTS now has rack power: A–H bypass each bank's whole effect chain (its mixer EQ, pan and volume stay live) and MASTER FX OFF bypasses the bus compressor, OWB-12 chain and limiter without stopping playback.",
+  "pub_date": "2026-12-09T03:22:07.001Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXI3TmxnbmZ0YUNpVzIxYTdTM1hVZEo2TjNmQjFiNEtjeXFjYVVPMmtaQTFYbXBSYWtaTHB3ZDg2WVlsUXpqRDZ5SG80ZVkwVEZZUVBSUGJ6aU5tSnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgyODk4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg5CjZjeGZhQzBxQlByZTFZTnpPWTNJWUF2emc5SzJWQm5DL1VmL1ZJaHhFR0t2MjJNQXRpY2FMeFdLMFhaTWRjeEN1cWJaK3dQNDVZSWFvZjdIbEN0WkR3PT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.89/Optimus.WORQBOX_1.0.89_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWhkbnpoNE96NXNMV0xNdzJjaXVFdjRNbndnR2M1N2ZyNEVmUlByQkJlTGVaODVYSmRQOXRRVC9idmdkVUJmQS9BNFlIQzN4WjRBTG5aK1VCbW1QWmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg2NTE5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkwClJEdGhZSWZ2Qlh5KzltRzNKQWRjdUZ5b3RvNFQyK0o4NHB2TUdGTjN3cFNUVDZ2OUR1Qk5iMEhxNGN2TVN2OUNqTHJPbk5lZXJvYWpieksxeVVOR0JnPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.90/Optimus.WORQBOX_1.0.90_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXI3TmxnbmZ0YUNpVzIxYTdTM1hVZEo2TjNmQjFiNEtjeXFjYVVPMmtaQTFYbXBSYWtaTHB3ZDg2WVlsUXpqRDZ5SG80ZVkwVEZZUVBSUGJ6aU5tSnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgyODk4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjg5CjZjeGZhQzBxQlByZTFZTnpPWTNJWUF2emc5SzJWQm5DL1VmL1ZJaHhFR0t2MjJNQXRpY2FMeFdLMFhaTWRjeEN1cWJaK3dQNDVZSWFvZjdIbEN0WkR3PT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.89/Optimus.WORQBOX_1.0.89_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWhkbnpoNE96NXNMV0xNdzJjaXVFdjRNbndnR2M1N2ZyNEVmUlByQkJlTGVaODVYSmRQOXRRVC9idmdkVUJmQS9BNFlIQzN4WjRBTG5aK1VCbW1QWmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg2NTE5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjkwClJEdGhZSWZ2Qlh5KzltRzNKQWRjdUZ5b3RvNFQyK0o4NHB2TUdGTjN3cFNUVDZ2OUR1Qk5iMEhxNGN2TVN2OUNqTHJPbk5lZXJvYWpieksxeVVOR0JnPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.90/Optimus.WORQBOX_1.0.90_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWlMd2x3R1cwWm5TeWFDNjdFcVU1NEZUQXRiL3kxMW1oY1pRVSt4RVF4UE9RK0E2azJGTXlmdTRlT1Z0VTdadGZmVWlOQlFZNUx6MUZCanhCVmhtb3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgyODk4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC44OV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjg5CmFEOHY3dDZiRGdFYjcxbnQxYktjWUs1REszVXo1VURQa2tDVk5wUGZzOUEvZFc1U1RERnNXRWFmNlpjU25paW54bDUxeVNlVlZXenZBSDBNcGlJeEJnPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.89/Optimus.WORQBOX_1.0.89_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXRsK1A4cXVhY3E4emJDN2VBemExSndLU05ONVNUK0YyeXRSUXEvNTZnaDdLUHZxZE5ZUk1ZcHl1TWo4WHhEY3RUNnZDY0RUR1EveUFLTm9sYmhJSUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzg2NTE5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45MF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjkwClIyVTczV2NYQWgwVW8rVHRHU0lvTElyNHhHWGVCZHNteG5wc24rbXA4ekJ4V205QlNtdVU0UEZLc29UTnkxR2txalZzNmM0Vkg5ZlYzU0ZkZXYvRERnPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.90/Optimus.WORQBOX_1.0.90_x64_en-US.msi"
     }
   }
 }
