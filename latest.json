@@ -1,19 +1,19 @@
 {
-  "version": "1.0.97",
-  "notes": "OWB-12 now lists the audio devices actually connected to the computer: SETTINGS ▸ OUTPUT and INPUT are real pickers with the device names, not just DEFAULT/USB.\nPicking an output moves the whole engine to it (the app re-targets the audio context), the choice is remembered on the device, and the list refreshes by itself when something is plugged in or removed.\nNames stay hidden until the app is allowed audio once — the SHOW DEVICE NAMES button asks for that in one tap — and a TONE button confirms the chosen output by ear.",
-  "pub_date": "2026-12-09T12:58:15.813Z",
+  "version": "1.0.98",
+  "notes": "MIXER ▸ OUT now works like a DAW: pick the interface in SETTINGS, and each bank's OUT becomes a list of that interface's own channels (MAIN, OUT 1/2, OUT 3/4 …) instead of a chip you tapped through.\nThe mixer names the interface in use and how many channels it gave up, so you can see what you are assigning to; a device with only a stereo output honestly offers MAIN only, and SETTINGS ▸ OUTPUT can force the count when a driver under-reports.\nThe OUT walkthrough gained a first step about picking the interface, and its assignment step now describes the list.",
+  "pub_date": "2026-12-09T13:29:37.077Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXVVM2ZsMnIyTHZHdElOenZDTGNRNXBkQWRUdElzTEwzZXBMVUpDYk1xS0c3WHpxV0lvM3BFdmE1VzJTZGZwQkxsWHMrUVZIY09sek1pSnRCbXBWSFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIxMDg5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45N194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjk3Cno5WFBzQ3U0a2NVazNvZ0gvdGErVUI0eUdwSGY0d016RGdLOGtIaUo2N0tuQld0a1dqRXoyeVlIQmlaUnZvSkJFVVdtcGg0cVh4dllmeEdQRCtoMkRRPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.97/Optimus.WORQBOX_1.0.97_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXRPSUZEbEUvVXRCbkNTVEZqaTNjTEZjNlpLcnpXTlRFNzdBbFQrK3FSZm1Bd1BIWDk3MFBLSVhmSnZtVmpobHd3UmhWWVUvUVpQR3hTWEdTaFFaTkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIyOTcwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjk4CkhzY2JpU2JLRmhTL3RiU0JRTE1ObXF4L1hCVHcweDBpTXB6dEplNlJMdnljK0JrbXJOQVpNUitWNHVsSGo2bEYyWEpVelZ6dWFwU3hMNzBRN1NNZ0NRPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.98/Optimus.WORQBOX_1.0.98_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXVVM2ZsMnIyTHZHdElOenZDTGNRNXBkQWRUdElzTEwzZXBMVUpDYk1xS0c3WHpxV0lvM3BFdmE1VzJTZGZwQkxsWHMrUVZIY09sek1pSnRCbXBWSFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIxMDg5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45N194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjk3Cno5WFBzQ3U0a2NVazNvZ0gvdGErVUI0eUdwSGY0d016RGdLOGtIaUo2N0tuQld0a1dqRXoyeVlIQmlaUnZvSkJFVVdtcGg0cVh4dllmeEdQRCtoMkRRPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.97/Optimus.WORQBOX_1.0.97_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXRPSUZEbEUvVXRCbkNTVEZqaTNjTEZjNlpLcnpXTlRFNzdBbFQrK3FSZm1Bd1BIWDk3MFBLSVhmSnZtVmpobHd3UmhWWVUvUVpQR3hTWEdTaFFaTkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIyOTcwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjk4CkhzY2JpU2JLRmhTL3RiU0JRTE1ObXF4L1hCVHcweDBpTXB6dEplNlJMdnljK0JrbXJOQVpNUitWNHVsSGo2bEYyWEpVelZ6dWFwU3hMNzBRN1NNZ0NRPT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.98/Optimus.WORQBOX_1.0.98_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXBnNC9KQ3ZSbXNuR1RYOERuclMrTVlpV1JaaElXdGI5akdPb3lmeGt0MThBeWVBTCtaWXl3VytCMzNHZEFTZUVLZnBMVHEvSkIxRVhOa3ZmbVpkMlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIxMDg5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45N194NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjk3CjlTWnppaFdiQjdCUU5jUk5HOFU3M29nNFg2WnlaWStjR2JNWFNrVmt5ck5WTlJEZ1ZrTEMxMjhaem9rNU1jUmxOVmE0bHcyaEdGV0N3dFJ2Q2xKQkJBPT0K",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.97/Optimus.WORQBOX_1.0.97_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXV0QW1ZQXMwYlNQOEZLcWNSNDhvM20zMWNUdTN1bUhWU1ZqYmVMQy90U1c1V2l2SU1Vdk5ROWFHcHNlQ1NsdkRnVmNFRWdCcGZTelY0NmFtQS9ENUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODIyOTcwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC45OF94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjk4CnFYdStJeGZoREdRSmRTRWpHYnBFeW1NTk1ON1hja25meG9KdE9KOFI2NDluV1YyWkJ6UEszUWh5N25XM2w4MkI3a0xuS1JaaGNuZFZydWxsMnZyaUJ3PT0K",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.98/Optimus.WORQBOX_1.0.98_x64_en-US.msi"
     }
   }
 }
