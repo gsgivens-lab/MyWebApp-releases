@@ -1,19 +1,19 @@
 {
-  "version": "1.0.100",
-  "notes": "Rolled back the eight-bank output feature: the MIXER OUT row, the per-bank channel lists, the stereo/mono switch, the reduced OUT walkthrough and the OUTPUT pairs block in SETTINGS are all gone, and each bank goes through the master bus exactly as it did before.\nThe mixer is back to its plain EQ · PAN · VOL · PUNCH strip and footer, and bank audio reaches the speakers by the same path as 1.0.89 — verified with the playback test at 0 skipped steps and 0 ms scheduling lateness.\nKept, because they were separate requests and work on their own: the audio device pickers in SETTINGS (output and input by name), the per-bank and master FX switches, the flat rack keys, the two-release changelog, opt-in updates and the folder search.",
-  "pub_date": "2026-12-10T04:04:47.730Z",
+  "version": "1.0.101",
+  "notes": "The owner's manual is up to date again — the on-screen INFO screen and the PDF it generates now cover folder search, ✦ DE-DRUM and its strength slider, the muted-pad M chip, rack power with MASTER FX, the SETTINGS device pickers, POLYPHONY, the voice and sample limit notices, the two-release changelog and opt-in updates.\nNothing describes the removed bank outputs any more: the FX section reads A–H, the FILE menu documents SETTINGS, CHECK FOR UPDATE, PROJECT INFO and PURGE UNUSED, and the claims match what the app actually does.\nThe showcase page gained the same features as cards, so the storefront and the machine tell one story.",
+  "pub_date": "2026-12-10T04:45:42.382Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWl1ZVBNc05tZmNObjdMUGpSbHdLMHA4UFlaQnJRaTR6bFRVUXJidjNNNnFCRzZNMW42WEVINXhLSHUreHNkV3AwekFjWVY5Z211YkVQUVhtK1R4Y2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc1NDgxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDAKUnV3UllUd2NaUkVqS2hHa3dUeEhmR0dzYWJjZmgxc0VES2ZVWmpnT0Y4TjJKVytuanNFcC8xQU9RQ1BQM3J1Y2o5U3hGQkxiRWZGeVgrNzU4czd5Q0E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.100/Optimus.WORQBOX_1.0.100_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXNOREp3UzZVNVIvdko3NThTQkI2OHZHaVhqL3AwejdxdTdRbXRrcHAzOVdzejJJazYvMzQzSU40enhVcmUzYStlczBWMlIzMGsyUnE0SS9QR09YRVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc3OTM2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDEKdkFYU1ZCRGRFWGtTdTNtVmJzR3ppSzFucEpQNGJaYitRZVRxanJSMDhYNUdLZWpEL3EvSTU2TEFFUk1uOTFSd2ZVRTNncThZWUtnMGFHcWN6d0lXRFE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.101/Optimus.WORQBOX_1.0.101_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWl1ZVBNc05tZmNObjdMUGpSbHdLMHA4UFlaQnJRaTR6bFRVUXJidjNNNnFCRzZNMW42WEVINXhLSHUreHNkV3AwekFjWVY5Z211YkVQUVhtK1R4Y2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc1NDgxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDAKUnV3UllUd2NaUkVqS2hHa3dUeEhmR0dzYWJjZmgxc0VES2ZVWmpnT0Y4TjJKVytuanNFcC8xQU9RQ1BQM3J1Y2o5U3hGQkxiRWZGeVgrNzU4czd5Q0E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.100/Optimus.WORQBOX_1.0.100_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXNOREp3UzZVNVIvdko3NThTQkI2OHZHaVhqL3AwejdxdTdRbXRrcHAzOVdzejJJazYvMzQzSU40enhVcmUzYStlczBWMlIzMGsyUnE0SS9QR09YRVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc3OTM2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDEKdkFYU1ZCRGRFWGtTdTNtVmJzR3ppSzFucEpQNGJaYitRZVRxanJSMDhYNUdLZWpEL3EvSTU2TEFFUk1uOTFSd2ZVRTNncThZWUtnMGFHcWN6d0lXRFE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.101/Optimus.WORQBOX_1.0.101_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdMK01lZ2ZFNGFVWHcyTHhQMUM4SExyc0NzQzBTYlRML2dOU2VaNDUrVk1Ea0lLeUJwM2lxVkdCanFjd0gxWVZmQTJLZ0JGUWtHM0s4bEg4cTFXaUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc1NDgxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMDAKMXprV2JmSk91dHBpa2tGejJkeGhvOEw3Tkx4TjBiQWNEdUVEVjdQYTlESkY1M3NTR2YvUW5yUXIxZHZobStHNTRILy8wTVU5dzY1QkUxQXNxb0UyRHc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.100/Optimus.WORQBOX_1.0.100_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXBqaXZ5byszVVBuZFRiQVNCODZDMTlDNkdpWmpIRXJWU3JoN3RMOW9uMG9YSXlQZlQ1NFBxOEtmK1M5bVNmSklqdkRseXU2MzNrOFF0L1laOFdrQ1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc3OTM2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMDEKSXdqWGNwZ1VYTCtYZkUvQkhJWldQYWY4TXp5dU9xY1g1ZzdjOWxDQ0lpdFp3ckZQOUZGS00xN1EzdkRhOFZDRFU0bldhU1RxQm9McUR3VTMyRWJJQVE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.101/Optimus.WORQBOX_1.0.101_x64_en-US.msi"
     }
   }
 }
