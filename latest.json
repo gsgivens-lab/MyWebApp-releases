@@ -1,19 +1,19 @@
 {
-  "version": "1.0.102",
-  "notes": "Text is clean again everywhere: three source files had been saved through a single-byte code page, so dashes, dots, arrows and the info / close / cloud symbols were appearing as stray Latin-1 runs on screen and in the PDF.\nEFFECTS RACK POWER now matches the MASTER FX button — solid amber with black lettering when a bank's rack is running, and an amber outline with amber lettering when it is bypassed. Still flat, no glow.\nA new test fails the build if corrupted text ever reaches the source again, and the browser check sweeps every screen for it.",
-  "pub_date": "2026-12-10T08:29:33.812Z",
+  "version": "1.0.103",
+  "notes": "NEW: THE VINYL SHOP - 125 genuine 78s from the Internet Archive Great 78 Project in five crates (78 RPM Roots, Latin Heat, African & Caribbean, Eastern Tones, Med & Middle East), each sleeve printed with the disc's own artist, title, year, language, label and catalogue number.\nPREVIEW streams the actual recording; LOAD TO PAD copies that side onto the selected pad and stores it on your device, so the chop still plays offline. REFRESH CRATE restocks one crate, REFRESH ALL restocks the set.\nTap the heart for SAVED FOR LATER, drag favourites into a CUSTOM CRATE you name yourself, and open any sleeve's link to the original disc on archive.org.",
+  "pub_date": "2026-12-11T05:32:55.358Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXRPUnVPNTcyWkM5VnZ3NmNJdWdua092Q0ZYbDRvdGx0ZllzMk5UblYwbEFjaE51TjJIY2RqdDQ2MU9FazJZdktsNktpMnUvVnkyeFROWEFUYW9UYVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkxMzY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDIKT25ud2tiWFlOOE9LMmtRR1o2Mkx6bnJsZXg1aXRwT3pkK2drTVplYkRUbStEZ1I2L2tXZGdENWZtR0lDOWE3VUIvNTZGMDBrZFRLQkRURS9Fa2plQ3c9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.102/Optimus.WORQBOX_1.0.102_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpSYWdRTC9mV2JpTGxoRTZhSDlOMmQwdndHb3lPQWUxNkF4aG5lSks1Z1NlcWt3U3ZkdXJ5UDZkNER6ZDA3VnFObVR1VVV5dzY2N3pLRjJiSDdkeGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY3MTY4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDMKS01zL0JuNEYyYlYvYXZWTVdmU3BJbE9jNXk4UnA0azlkVkoxMnk0RFhzU0htU2ZUSUFJMExpVGZmY3h2SkRlWHg2QlpFSUxCMEI3V0kyZzdXWTN6Q3c9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.103/Optimus.WORQBOX_1.0.103_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXRPUnVPNTcyWkM5VnZ3NmNJdWdua092Q0ZYbDRvdGx0ZllzMk5UblYwbEFjaE51TjJIY2RqdDQ2MU9FazJZdktsNktpMnUvVnkyeFROWEFUYW9UYVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkxMzY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDIKT25ud2tiWFlOOE9LMmtRR1o2Mkx6bnJsZXg1aXRwT3pkK2drTVplYkRUbStEZ1I2L2tXZGdENWZtR0lDOWE3VUIvNTZGMDBrZFRLQkRURS9Fa2plQ3c9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.102/Optimus.WORQBOX_1.0.102_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpSYWdRTC9mV2JpTGxoRTZhSDlOMmQwdndHb3lPQWUxNkF4aG5lSks1Z1NlcWt3U3ZkdXJ5UDZkNER6ZDA3VnFObVR1VVV5dzY2N3pLRjJiSDdkeGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY3MTY4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDMKS01zL0JuNEYyYlYvYXZWTVdmU3BJbE9jNXk4UnA0azlkVkoxMnk0RFhzU0htU2ZUSUFJMExpVGZmY3h2SkRlWHg2QlpFSUxCMEI3V0kyZzdXWTN6Q3c9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.103/Optimus.WORQBOX_1.0.103_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpCUFNtc2o1T2tHWHU1VENSeWkydk1BZ1Fxa3FMMHEyR2xXTUdHM2VhdjdsUDUzTnZyOXdhOHNvMFYzaTRZbzczajgxV3p3Y2NOTkdDaThTMVpuT3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkxMzY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMDIKOC9zbHp5MlJaRUlWRUZaN0VhU3VrNFZrd0JoK3o0NjdTaDdUKzUxV1owSHRoQnY5ZWpWNE9CYjJOdGNIK0tqWTRPNm93UmNDMGVjRzB2OGtmL282QlE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.102/Optimus.WORQBOX_1.0.102_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW9UK09OVFh2OWZ2OEIxWGVFV2k2bWNRcWdwNHd2ZGM1bmEwZ0tINVJyNHBSYkFQeWNLTTZIUmYwN0JYUFFXNWRhRVBRUGdXUG42a0JBbVhsLzV5ZGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY3MTY4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDNfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMDMKTE1zWWxCZnY1dkhkd2hVNklCelNYd1JYQ2ZTS2FMNGxVdG5IWHJ3elZzR1FmYk5IODA0VGR6VDdpVk44dFlWdzBscXhCSi9MMEU4QjcyRVFWeU5aRGc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.103/Optimus.WORQBOX_1.0.103_x64_en-US.msi"
     }
   }
 }
