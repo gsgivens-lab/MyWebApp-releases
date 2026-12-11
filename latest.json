@@ -1,19 +1,19 @@
 {
-  "version": "1.0.106",
-  "notes": "REFRESH now changes the records themselves: each crate is dug 60 to 75 sides deep but shows 25 at a time, so a refresh deals a different 25 instead of re-ordering the same ones. The crate header reads e.g. 25 RECORDS - OF 75 IN THE CRATE.\nThe shop grew from 125 sides to 359 verified Great 78 recordings across the five crates, every one checked the same way: the disc's own credits read from the archive, and the file fetched once to prove it plays.\nThe hand you are dealt is remembered on your device, so a reload shows the same 25 until you press refresh again - and nothing is ever removed from a crate, it just goes back into the pile.",
-  "pub_date": "2026-12-11T07:39:02.782Z",
+  "version": "1.0.107",
+  "notes": "The owner's manual is now a proper reference: a numbered CONTENTS rail down the left lists every section with how many entries it holds, and tapping one jumps straight to it and flashes the heading.\nThe contents follows you as you scroll, marking the section you are in, and SEARCH still works - it now filters the rail too, showing how many entries matched and which sections still hold them, then restores the whole book when you clear the box.\nFixed three places that still quoted the old 125 sides: the manual, the PDF cover and the showcase page now say 359 records, with 25 dealt from each crate at a time.",
+  "pub_date": "2026-12-11T08:12:53.549Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdQcnpwL3Nwd3hTYVpOK2g2bUgzZmF3aENkSitDbjM4WHp5Y2hWclBHdHJuaU1qa3QwT2NLdlFkSGp4WjZ6RDVyb0RJZE0rZy91MFk0N3doVjBKL1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc0NzM1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDYKSmxaamVSc1p4TFdXT3NKS1ZZSEtLbmIxTmJWazVXQ09GU2xJbVFxK1IyRUdLZVorcVdyUjFnMHJjQjVTQUhLVTZ3SWZqemladWNZNnRHYmNyUEl1Q1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.106/Optimus.WORQBOX_1.0.106_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXFxNkFsNzBuUjl4YUlnQlFxeXJwbjU3cFkyVnVrUjcweE4vVHUzVHJKNHdqbmtkODQ2eklYV3dIUTNZTnFWQjVFTVA5ZXUrRjVKTnp2ak9NVFR2WlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc2NzY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDcKTjFaRmJySm9sbkdTSUNEUW9UTmIrMHIyK092Y3pvZW1KMjlsVHBSTE84MGUxR2tPRnV4TnlCd1pJaytLdU5KUkVwMElFT3pmMzc5WXZncGtiYVh0QlE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.107/Optimus.WORQBOX_1.0.107_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdQcnpwL3Nwd3hTYVpOK2g2bUgzZmF3aENkSitDbjM4WHp5Y2hWclBHdHJuaU1qa3QwT2NLdlFkSGp4WjZ6RDVyb0RJZE0rZy91MFk0N3doVjBKL1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc0NzM1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDYKSmxaamVSc1p4TFdXT3NKS1ZZSEtLbmIxTmJWazVXQ09GU2xJbVFxK1IyRUdLZVorcVdyUjFnMHJjQjVTQUhLVTZ3SWZqemladWNZNnRHYmNyUEl1Q1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.106/Optimus.WORQBOX_1.0.106_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXFxNkFsNzBuUjl4YUlnQlFxeXJwbjU3cFkyVnVrUjcweE4vVHUzVHJKNHdqbmtkODQ2eklYV3dIUTNZTnFWQjVFTVA5ZXUrRjVKTnp2ak9NVFR2WlFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc2NzY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMDcKTjFaRmJySm9sbkdTSUNEUW9UTmIrMHIyK092Y3pvZW1KMjlsVHBSTE84MGUxR2tPRnV4TnlCd1pJaytLdU5KUkVwMElFT3pmMzc5WXZncGtiYVh0QlE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.107/Optimus.WORQBOX_1.0.107_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJGODRMeTdRcVBZci9XaXRRVkJIcEJJMENGemdQRmdZL1FvU3JaVjhEM0dtVGZaNitqc1hxbENDV0pWM2RHbGg3TzZPUGtodEZBM0xYSWhDTURJeEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc0NzM1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDZfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMDYKQVVJK21pam9wcThyZjhhVUJtck1xajFOMUtleXdHMFArM285THBsbmlmR3lOUjVuSkFTbC82cHVWU25IWmJhU0M4NmdBck5sdjVid1Axc253QUxkQ0E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.106/Optimus.WORQBOX_1.0.106_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWptNWsvVE9ldXJHRGd5Vzl5NlNEYktxNjBEVjlRbUR2RW83WHpqVXlrdC9xV1p0NGFZc0xJQzlnUGRZOWIzdzE4eFFqYktRc3YzeXFGYU1PYklXVmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc2NzY2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMDdfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMDcKbCs2bk1BYmNDTUJaMjJPRDJuT2NJRm5vNVkvc25xOUcyMjFFRkVSd0srQTZ5MExjTCtIVU9FM3hwTjRiNDhEWFU4ZmhWTVBJdFNRc090bXJocXdEREE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.107/Optimus.WORQBOX_1.0.107_x64_en-US.msi"
     }
   }
 }
