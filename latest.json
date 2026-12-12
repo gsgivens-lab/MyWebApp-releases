@@ -1,19 +1,19 @@
 {
-  "version": "1.0.112",
-  "notes": "CRATE DIGGERS has a new curator: the Internet Archive uploader Blinkky.fr, who specialises in library music (KPM, De Wolfe, Tele Music, Bruton, Amphonic) and jazz-funk, soul-jazz and rare-groove LPs.\nEvery record is an original 1960-1999 release on a library publisher or an independent label - no major labels, no compilations or reissues, no household names - with one sampling-length cut per record. REFRESH digs the same curator.\nPREVIEW now streams, so a record starts in about a second instead of waiting for the whole side to download; the button reads LOADING while it connects.",
-  "pub_date": "2026-12-12T15:56:26.999Z",
+  "version": "1.0.113",
+  "notes": "BROWSE / IMPORT stays open while you load pads: LOAD TO PAD shrinks it to the HIT A PAD strip, and after the hit the full browser comes back in the same folder, ready for the next sound.\nOnly the close button closes it now, and it reopens on the tab, location and folder you last used - even after the app restarts.\nTicked files clear after LOAD TO PADS so the same set is not loaded twice by accident.",
+  "pub_date": "2026-12-12T16:56:36.020Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXV4T2d5L3pEK3ErcUVJRDMwSEZJcnFMNVl1cGF3SlBzcEovQitLNEFPdEtIcHFrMmhhMXRWYnNCNjVSQlhubU5UTHpUdTY0dzFxblRiYnV6VGNFQXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkwOTgwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMTIKMHpTekdrOG5FaTh4Z1E5dUFpaFgzSVdzeFhDVGIwblVnV2FxdnNRLys2OEMvVkxUTlM3WHp2TWJpVHl3RDBFQWtMNGxwTjN4a0F0d3V5aDlaSVNIQ0E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.112/Optimus.WORQBOX_1.0.112_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW9IbmR1a2FPdEtxK1BvU0RrdWFsNWkvcThIaGpmOHo4ZnZmUGVuY01xSEdFaHdQdVBJRkFXVDBKdUpKZEFHSXJxM0ora1UxdG5QdC9hNGQ4bUJkR0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk0NTg5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMTMKTjhhYmtwdHRqN1JZSDNmZGtkTituVEJWbnY4eFlGNXVGU3dHalowclBjVGI2MExBYkt5bVlIdnRIVytrYlphRktIS1ZHQ21FRTRPUzdSTEN5SFZXREE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.113/Optimus.WORQBOX_1.0.113_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXV4T2d5L3pEK3ErcUVJRDMwSEZJcnFMNVl1cGF3SlBzcEovQitLNEFPdEtIcHFrMmhhMXRWYnNCNjVSQlhubU5UTHpUdTY0dzFxblRiYnV6VGNFQXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkwOTgwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMTIKMHpTekdrOG5FaTh4Z1E5dUFpaFgzSVdzeFhDVGIwblVnV2FxdnNRLys2OEMvVkxUTlM3WHp2TWJpVHl3RDBFQWtMNGxwTjN4a0F0d3V5aDlaSVNIQ0E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.112/Optimus.WORQBOX_1.0.112_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW9IbmR1a2FPdEtxK1BvU0RrdWFsNWkvcThIaGpmOHo4ZnZmUGVuY01xSEdFaHdQdVBJRkFXVDBKdUpKZEFHSXJxM0ora1UxdG5QdC9hNGQ4bUJkR0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk0NTg5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMTMKTjhhYmtwdHRqN1JZSDNmZGtkTituVEJWbnY4eFlGNXVGU3dHalowclBjVGI2MExBYkt5bVlIdnRIVytrYlphRktIS1ZHQ21FRTRPUzdSTEN5SFZXREE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.113/Optimus.WORQBOX_1.0.113_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXV4Mk5xR0RrZ2VMd1YxN05vdHROWi9zejNmVWFHVm93cG9na0pIdGpHNXJBMG4xUDJ2eHU1aDVNMmI0TE5DNXFhYjA1N2hsczQzZUNmM0pGM25oWWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDkwOTgwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMTJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMTIKL0gvSElRNHpLNEFxdlo5Zm5qREZ1Y0lMWmYvT0dlRnZpZFUvTExrTGF3RllNbEVQSVhpTFhkeEdKSVVyeVRDdWI3L05sYlU5MXY3QVBvOWF6WGJrRFE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.112/Optimus.WORQBOX_1.0.112_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXBXYytubDUrOW1lamZjQ2I5alJEWWx0bkRDTE8xcm9IWGMwSlg2dnA1eVp4c1JEdEpwYWpSbGpGdzVsU3R5S0dlUWtJVWZCWnY4NGp6VlVvOUx1TXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDk0NTg5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMTNfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMTMKOFhWS241WFpFR1N6V2RDbkt3YXFkN3N1SVcwUHdiMVRXb3lZVkMxTTZFQ0h2R1RBNHc5YnNwdWRrUmJLdW1hbEY4UmNITmphZ2dxeDY5dUJsam9xQXc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.113/Optimus.WORQBOX_1.0.113_x64_en-US.msi"
     }
   }
 }
