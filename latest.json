@@ -1,19 +1,19 @@
 {
-  "version": "1.0.122",
-  "notes": "Space Grotesk for UI text and Space Mono for all numbers across every theme, bundled offline for web and Windows.",
-  "pub_date": "2026-12-17T01:59:19.046Z",
+  "version": "1.0.123",
+  "notes": "Minor performance and stability improvements.",
+  "pub_date": "2026-12-17T04:41:25.507Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWgwcEFrZVJ1VFJzMEtlRkJMZnRDQlpEcFI0YmltL1F1SGNtSWpqeGN2bHQreDFCRllyL0FZR3JwRkRyZUt2Sk1GcW53c09qbWFiWFV5bkJnSlBxK2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcyNzUyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjIKM1RSTTJiRmxMZk5YNVVWcjFrKzhBRVZPNEJVODZ0VWYyMTFpRVBTMXZJMVpwaUltellGLzJjaEtnSjNXK1JwRzh0czYyOU9XL2RWdEFGZXl0UTJOQnc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.122/Optimus.WORQBOX_1.0.122_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW50SExDZ3I0S1ByWDc5bVZOaWx4alhSVHlkRVhSQjJJalp0dTV0d3pOL1IrT3UrL1VDLzEwZjdsSW5JTjhEUUplWXJpZ2p6RDkvRE52ak1vSXBnN3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgyNDc4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjMKeW9CbGZNWVBpejVoa1V3K0RwNGcxaVM1TUpIN2lITDAvMlplSzFNNjBsUlVWcThTd25WaHRGM3piZGlHRS91aGlqQms3cGpHRlk1L1BKSVo5STg5Qmc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.123/Optimus.WORQBOX_1.0.123_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWgwcEFrZVJ1VFJzMEtlRkJMZnRDQlpEcFI0YmltL1F1SGNtSWpqeGN2bHQreDFCRllyL0FZR3JwRkRyZUt2Sk1GcW53c09qbWFiWFV5bkJnSlBxK2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcyNzUyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjIKM1RSTTJiRmxMZk5YNVVWcjFrKzhBRVZPNEJVODZ0VWYyMTFpRVBTMXZJMVpwaUltellGLzJjaEtnSjNXK1JwRzh0czYyOU9XL2RWdEFGZXl0UTJOQnc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.122/Optimus.WORQBOX_1.0.122_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW50SExDZ3I0S1ByWDc5bVZOaWx4alhSVHlkRVhSQjJJalp0dTV0d3pOL1IrT3UrL1VDLzEwZjdsSW5JTjhEUUplWXJpZ2p6RDkvRE52ak1vSXBnN3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgyNDc4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjMKeW9CbGZNWVBpejVoa1V3K0RwNGcxaVM1TUpIN2lITDAvMlplSzFNNjBsUlVWcThTd25WaHRGM3piZGlHRS91aGlqQms3cGpHRlk1L1BKSVo5STg5Qmc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.123/Optimus.WORQBOX_1.0.123_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWp1b0ZINjZ4ampVbUQ5UDBvNHJodnBteENYOXROVzJxWEdnbzF4RnFWVlJJVTFmSHR6VWFrSXVVUlJSZDB2R1dQYTBhNUZncmVpbVRCLzJuVVpseXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcyNzUyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMjIKb3IxWTJ2Q2J2b0ptVThkMHI5Q050b0NFL21YRjM1ZmRoSUg4amFsaTA1VXFsclRUdHVVcjVHN3hJT3VTbE81bHBZM3Z3RmpYTkpEYnQrV1IwdHowQUE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.122/Optimus.WORQBOX_1.0.122_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWxpQU8zazRBdFkwS2NGNWtCNnN3K2tsd3ZiUFo4OVhUbTZlZ045c0hFZWNicFFtYzhwb3hJTVRjR0ZPelpVcTN6YkhydUtNaU0zR1FZRlNQb05tTnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgyNDc4CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjNfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMjMKMFhENWg3V2NWT0RqcVYySzEzUFRmWnRPMWhhYXpYNW4rS0RkRnhtMUIxVkhCOGRiTTVMZmxWZmJMbXA5eUpDS3hKc1ZaditOcnFlNFJZaXdqbDhhREE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.123/Optimus.WORQBOX_1.0.123_x64_en-US.msi"
     }
   }
 }
