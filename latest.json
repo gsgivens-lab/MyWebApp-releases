@@ -1,19 +1,19 @@
 {
-  "version": "1.0.123",
-  "notes": "Minor performance and stability improvements.",
-  "pub_date": "2026-12-17T04:54:24.377Z",
+  "version": "1.0.124",
+  "notes": "RESET BANK on SAMPLE; RST NUDGE and CLR BANK on SEQUENCER.",
+  "pub_date": "2026-12-17T19:39:39.610Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdYcHBVVWVCOHNGUUppTlVYamdjalJIVVk2STJjWDYvY25BR21pdnJtRW1DNFkwTUtGR0JBd2U1T21rektNOVkzZDFobHlhK1k2S1hBbHlINkNxY1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgzMjUxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjMKNGpoZGYzNUtHTWR1ZnFNNXAyZ29LMWUyaEJiNjZYMUpFOFlGQjdxRTdvanhLcVpHdUo1SlJ1R0VqaE1LaFVLbnp2cGd2bzV5ZG04dy9DWlcwQUZnQVE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.123/Optimus.WORQBOX_1.0.123_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWl6MFNORXhWck9pVlBYTzd3bW5OZ3Q5STlxci9zSGdobmlFbzI5R01IcXlncWFpMUZROVpBUkdzK3Ivb2puLzhVMlV6aVJSeHJMR2g1QzAzYlBKY0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM2MzcxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjQKd1NpS1lzaGRoN1pLQk9vVXRLdGNaWDgvR0hCeWhjMlo3Y1g2cTVvUHRPY0QyMmloZkd0Y0N1ay9rVDNKeWVpY002Sk01NXhsZ2NJMjZ1enZodEowQmc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.124/Optimus.WORQBOX_1.0.124_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdYcHBVVWVCOHNGUUppTlVYamdjalJIVVk2STJjWDYvY25BR21pdnJtRW1DNFkwTUtGR0JBd2U1T21rektNOVkzZDFobHlhK1k2S1hBbHlINkNxY1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgzMjUxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjMKNGpoZGYzNUtHTWR1ZnFNNXAyZ29LMWUyaEJiNjZYMUpFOFlGQjdxRTdvanhLcVpHdUo1SlJ1R0VqaE1LaFVLbnp2cGd2bzV5ZG04dy9DWlcwQUZnQVE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.123/Optimus.WORQBOX_1.0.123_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWl6MFNORXhWck9pVlBYTzd3bW5OZ3Q5STlxci9zSGdobmlFbzI5R01IcXlncWFpMUZROVpBUkdzK3Ivb2puLzhVMlV6aVJSeHJMR2g1QzAzYlBKY0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM2MzcxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjQKd1NpS1lzaGRoN1pLQk9vVXRLdGNaWDgvR0hCeWhjMlo3Y1g2cTVvUHRPY0QyMmloZkd0Y0N1ay9rVDNKeWVpY002Sk01NXhsZ2NJMjZ1enZodEowQmc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.124/Optimus.WORQBOX_1.0.124_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWxielZkY2taWDVzZDlwT21rK2w5cUg2RHV5YXJBdSs4TjRZNjluWnZMbmRWRmJNUnJwQ2dDYnpjN1diQWdpT3JqekxRMUN1MGgyZzgxblowL0hXZGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDgzMjUxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjNfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMjMKcCtlMXE0ZTRldUVwZXFiSkdIMVpWVGllMG9kMjRGK2FVYmZ0dTVqNmJTb25kWmwrbEdITjFCK2NiNHExYjAvNlJEQVF1dk83Z2NTbkptSkpVMFBRQlE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.123/Optimus.WORQBOX_1.0.123_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWduR0s2djJETnliRlo1YjlHS0oyNk5rQkdtWmxCVHU4MU0xK05UVkc1Wmhva0luNlFoeXhoeW90Nm9aMzVFOWxwVlM5QnoyL3NNTXl6U2wrOHNQWUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTM2MzcxCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjRfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMjQKTmowSU9BdnVKak13OUtESkVESk9zdkJEZzRDaFJYYzI1RXN2NGhmS1IyTW5SOFJnNVNEZUdLRmJoTVB6QXB6SFk2Wlh5d1lHUU5TdUhIV1MxbWpwQWc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.124/Optimus.WORQBOX_1.0.124_x64_en-US.msi"
     }
   }
 }
