@@ -1,19 +1,19 @@
 {
-  "version": "1.0.121",
-  "notes": "Four display themes in Settings (Default, White/Amber, Ice Blue/Amber, Green/Amber), plus updated owner's manual, PDF, and showcase.",
-  "pub_date": "2026-12-17T01:09:06.748Z",
+  "version": "1.0.122",
+  "notes": "Space Grotesk for UI text and Space Mono for all numbers across every theme, bundled offline for web and Windows.",
+  "pub_date": "2026-12-17T01:59:19.046Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW0vRHdpUWtseVAzUlB6SWlwYnJqOUs2bDZqbURsYzN5dUhNN1NHNnVXenR3K1NZc2FxS3cwQ2RnWkkzNElFNHBSN0E2MWtYZ1l6RkhNcnBPSjNvdVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY5NzM5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjEKZHJrMGFVZXVYelFhR0MrWTRpZmVrUW9BTDU2a3YzMUF4WGsxMERSak9MSVg2ZEljVUUwVytoL1Z4ODFmOElNT0tucEJlelNBR0JLZlBPVTdDQktNQWc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.121/Optimus.WORQBOX_1.0.121_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWgwcEFrZVJ1VFJzMEtlRkJMZnRDQlpEcFI0YmltL1F1SGNtSWpqeGN2bHQreDFCRllyL0FZR3JwRkRyZUt2Sk1GcW53c09qbWFiWFV5bkJnSlBxK2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcyNzUyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjIKM1RSTTJiRmxMZk5YNVVWcjFrKzhBRVZPNEJVODZ0VWYyMTFpRVBTMXZJMVpwaUltellGLzJjaEtnSjNXK1JwRzh0czYyOU9XL2RWdEFGZXl0UTJOQnc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.122/Optimus.WORQBOX_1.0.122_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW0vRHdpUWtseVAzUlB6SWlwYnJqOUs2bDZqbURsYzN5dUhNN1NHNnVXenR3K1NZc2FxS3cwQ2RnWkkzNElFNHBSN0E2MWtYZ1l6RkhNcnBPSjNvdVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY5NzM5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjEKZHJrMGFVZXVYelFhR0MrWTRpZmVrUW9BTDU2a3YzMUF4WGsxMERSak9MSVg2ZEljVUUwVytoL1Z4ODFmOElNT0tucEJlelNBR0JLZlBPVTdDQktNQWc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.121/Optimus.WORQBOX_1.0.121_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWgwcEFrZVJ1VFJzMEtlRkJMZnRDQlpEcFI0YmltL1F1SGNtSWpqeGN2bHQreDFCRllyL0FZR3JwRkRyZUt2Sk1GcW53c09qbWFiWFV5bkJnSlBxK2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcyNzUyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMjIKM1RSTTJiRmxMZk5YNVVWcjFrKzhBRVZPNEJVODZ0VWYyMTFpRVBTMXZJMVpwaUltellGLzJjaEtnSjNXK1JwRzh0czYyOU9XL2RWdEFGZXl0UTJOQnc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.122/Optimus.WORQBOX_1.0.122_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWtVa1ExL1NjN1NabkdDaFo1djhvSWZpelM2aHUrNzdXdGtzL1VvM25UQnd4Y0dUZEdYbC9aK09EdVFtd2haK3dSUVZDTlV0eDljYml1dTJZNnVvUkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDY5NzM5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMjEKS2FOM2Voc0FJaGQxNjJpeW15TnVGSSs4enEyU0hwcHZUVXJTWnVuK2FWbjV5V1dZMDFZN3NwbTdMN1J3TXJOWFIyTFN1K3NGVmFHaFMyU0ltZFlqQ0E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.121/Optimus.WORQBOX_1.0.121_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWp1b0ZINjZ4ampVbUQ5UDBvNHJodnBteENYOXROVzJxWEdnbzF4RnFWVlJJVTFmSHR6VWFrSXVVUlJSZDB2R1dQYTBhNUZncmVpbVRCLzJuVVpseXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDcyNzUyCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMjJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMjIKb3IxWTJ2Q2J2b0ptVThkMHI5Q050b0NFL21YRjM1ZmRoSUg4amFsaTA1VXFsclRUdHVVcjVHN3hJT3VTbE81bHBZM3Z3RmpYTkpEYnQrV1IwdHowQUE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.122/Optimus.WORQBOX_1.0.122_x64_en-US.msi"
     }
   }
 }
