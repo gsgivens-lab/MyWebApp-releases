@@ -1,19 +1,19 @@
 {
-  "version": "1.0.137",
-  "notes": "NEW: guided walkthrough, and tighter Quantize and Humanize timing.",
-  "pub_date": "2026-12-24T13:28:56.933Z",
+  "version": "1.0.138",
+  "notes": "Lighter screen changes while a beat plays, and a more reliable double-tap STOP on tablets.",
+  "pub_date": "2026-12-24T19:37:53.478Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW9xcnhIcVllZmhZUHpQcFRoQi9yWnNtRDNzSUJxdkJUZUtQd1BPcE94cFF5Q3BSeHJIS1JCMVpWVlgyL3VrT1MyUWRQUithRnBLWTkxVllZVm9VV2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4OTMwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMzcKcml5NlpEZENBNGwrOERubzdxV1VYd3BERTlJb1A2NlZ6MkkyQkJwdDRXMHZJMzlRSU9TWFcrREhQTmtlOHVHN3VGTlZpVzBpQ0M2c1Jza2UwVDdwQnc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.137/Optimus.WORQBOX_1.0.137_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWc5Y2o5YVhsWnBrSmQxU09RZTVlNVRFS3pqSUpLWXFDbUlxTU5UL3lULzI5UTM0OFphbEFJbGxtcjRMMTB5ZElyZXYrbWUxMlpTRTJ3SHhrUjZGTVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQxMDM0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMzgKUENjSjZuV1FJSjNWWGFwT2srb3pMNkx6Nm1QTnJMcmIvbzBwcFdSaElLR29VZTJWVnBNRC9aS0R3dHJ1YU15SHZsNFdsSE1lcHhxZ1Mxc0pkeWdSQlE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.138/Optimus.WORQBOX_1.0.138_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW9xcnhIcVllZmhZUHpQcFRoQi9yWnNtRDNzSUJxdkJUZUtQd1BPcE94cFF5Q3BSeHJIS1JCMVpWVlgyL3VrT1MyUWRQUithRnBLWTkxVllZVm9VV2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4OTMwCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMzcKcml5NlpEZENBNGwrOERubzdxV1VYd3BERTlJb1A2NlZ6MkkyQkJwdDRXMHZJMzlRSU9TWFcrREhQTmtlOHVHN3VGTlZpVzBpQ0M2c1Jza2UwVDdwQnc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.137/Optimus.WORQBOX_1.0.137_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWc5Y2o5YVhsWnBrSmQxU09RZTVlNVRFS3pqSUpLWXFDbUlxTU5UL3lULzI5UTM0OFphbEFJbGxtcjRMMTB5ZElyZXYrbWUxMlpTRTJ3SHhrUjZGTVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQxMDM0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMzgKUENjSjZuV1FJSjNWWGFwT2srb3pMNkx6Nm1QTnJMcmIvbzBwcFdSaElLR29VZTJWVnBNRC9aS0R3dHJ1YU15SHZsNFdsSE1lcHhxZ1Mxc0pkeWdSQlE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.138/Optimus.WORQBOX_1.0.138_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpTQXdRQkFqd0tLRGdIRGhtaDVJa2ZnbjFja1dsaXpET1dFOXArV1FkRXRwa3o2Y1YwR29vNTRXRUZVWmZuaFhzb2R3ZDdXRkQ4dDRNSDhTUVhWd3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE4OTI5CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzdfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMzcKNHc4S0tlbm1qNlZUN2dEbWZnNTA3Mis5cVZscy9VbmJjOE4xaXV4TDFJTlYzcWJsTDlsaE1QU2RnK2MzWkdoS3RCVWdPL016YWYyVzZsOW9GcElKQXc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.137/Optimus.WORQBOX_1.0.137_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXF3RGE5QzI4UmIvMGdNbk1acHJ4Ync4c3hXVnRpc1NmMWFpNE5SbnlsdkloYmhTdFM1QU1yZksvUjZ1NytJQjhmajc0bGViakRhUGw3N1ZuTzdnTGdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQxMDM0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzhfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMzgKK1JleDJNNlJGa0oxSjVqc1dselA5SzdHTXd5RGQzelIzNUNZQVptZTk5aEJ1QTBoVE1OVllyNlh3eEZGV0p6MldjQWtBUDJRcDFKOUk3SGhOLzQ5QVE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.138/Optimus.WORQBOX_1.0.138_x64_en-US.msi"
     }
   }
 }
