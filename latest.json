@@ -1,19 +1,19 @@
 {
-  "version": "1.0.139",
-  "notes": "Less screen drawing while a beat plays, to leave more of the processor free on tablets.",
-  "pub_date": "2026-12-24T20:39:32.295Z",
+  "version": "1.0.140",
+  "notes": "DIG: the docked player can be dragged and stays on top. Needle drop and marks are gone.",
+  "pub_date": "2026-12-24T22:28:21.579Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW41RENUZDBiOTJLKzZZTU1UZjBPSGtzTytSdU4zMDBHSnF2aFpLZmk5NW5jZ0FONVk0cEEraTFqdDdpZTZyYUZGOWlvTVZGTStZRHJFU00wM25PbHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ0NzU0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMzkKcnRCR0poNDVwdDh3MnZBMTVqL2JmYkdEeXJFSnpnbW1uWTh5anZXdGdjNXU4SDA0TXIrcFE5U2M0ZDRsS1RPZlllb3h2dmF1VDlXUGdZekgwY01wREE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.139/Optimus.WORQBOX_1.0.139_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWphNWNPRW1PQWYya09lWFVxb25WejMvRGZWTmxUY0FVc3BXNlJrUHBsQXhqVFNFL2RzVVdjcTNZc3loTDdWQjFTK2s1MlBXaGVoNmVDWFNuVFJ1OVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUxMjkzCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDAKM1dsZ1EwdEVCbGM0SC91V3lLTkVkdWg0Rnc3aXRmV1FGTjNvNUVPMWVDbHdlbjdZSVdOeUMyR1p3MFpxMGwxaTRQazdkRWJvQWdKeHFZNWhDZUhqQlE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.140/Optimus.WORQBOX_1.0.140_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW41RENUZDBiOTJLKzZZTU1UZjBPSGtzTytSdU4zMDBHSnF2aFpLZmk5NW5jZ0FONVk0cEEraTFqdDdpZTZyYUZGOWlvTVZGTStZRHJFU00wM25PbHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ0NzU0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xMzkKcnRCR0poNDVwdDh3MnZBMTVqL2JmYkdEeXJFSnpnbW1uWTh5anZXdGdjNXU4SDA0TXIrcFE5U2M0ZDRsS1RPZlllb3h2dmF1VDlXUGdZekgwY01wREE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.139/Optimus.WORQBOX_1.0.139_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWphNWNPRW1PQWYya09lWFVxb25WejMvRGZWTmxUY0FVc3BXNlJrUHBsQXhqVFNFL2RzVVdjcTNZc3loTDdWQjFTK2s1MlBXaGVoNmVDWFNuVFJ1OVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUxMjkzCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDAKM1dsZ1EwdEVCbGM0SC91V3lLTkVkdWg0Rnc3aXRmV1FGTjNvNUVPMWVDbHdlbjdZSVdOeUMyR1p3MFpxMGwxaTRQazdkRWJvQWdKeHFZNWhDZUhqQlE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.140/Optimus.WORQBOX_1.0.140_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXNxS2dCb1FQdGwwbUlkNER5ck5TM0lXbVFOa1BZc1FJOXU0OU5YVmxOWmxPRGFRRncxcTBJellYblYwTUZIVWh5RVNoUzR0dkI2WTM2S2VEcFpGbFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTQ0NzU0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xMzlfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xMzkKQUVKVi9sSmFpbUFXYTlxbG03VnZqV3kyTHZxK3dENGVDY3YrWFA2ODJ0RHE2amw3NWFCWkFod0ZWb2IvNEYxNDZYNk0waVY4RUg0RTBpRUd3SjBaQlE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.139/Optimus.WORQBOX_1.0.139_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdxSUh6UmptRVlhZlpKUW0rMnFZMmhJaWVXejFXQkUvQ0tYZXdCKzdmU3pBU0pLa0lTUFJHaFNvSmtNZktZZUY1dDQ3NEZjbktEeEZyaG80SjNtbmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTUxMjkzCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNDAKYUk1dVZIQ2JmNzRkNlJsdFkxTFRIZC8zZk40bUlQdGl6Y1Y3SEF4c2pJbjFreG5zMjNvK0UyV0RBbFFsc3JCdit5QVN2eFVtbEllMDNGTmRmWE51QUE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.140/Optimus.WORQBOX_1.0.140_x64_en-US.msi"
     }
   }
 }
