@@ -1,19 +1,19 @@
 {
-  "version": "1.0.142",
-  "notes": "Recorded pad hits no longer land early.",
-  "pub_date": "2026-12-25T06:35:59.543Z",
+  "version": "1.0.143",
+  "notes": "Automation can now be viewed and deleted by bank and pattern.",
+  "pub_date": "2026-12-25T22:20:15.442Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWd1RDEzejI5SXZlSWFwT0VPbnoyZlVma25HMU05aW5jZGYzenZueVVlL3NCOUs1ZmZZSG93N00rYjdGTC9jUUR5ZTd5YlNPa0VBd1JtSzkxTXZtSFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwNTI0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDIKTkQvRHNRU1FFYUFJb1JlTUpodlBsVU5ycGVJNDVYSjBVUVFzb3ZiNmZQNkhVbDJvaXZMbnp3eVlpVmtGYmNaR0xialFOcmFiTktibllmdFNFZXJrQ1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.142/Optimus.WORQBOX_1.0.142_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJvanVzY0ZnY3NQZ0tKQXNqdnQ0bTgvY1hPNmduWGhSUUFvdmpTSjhWMjAreXhkenF5cTcxOGdRa0dqbDl1M3ZFTy9wc01aL1pNZ0RoR2wxT1F6OWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM3MTkzCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDMKc25EVDdqcnRBSzQyS1JEVnQ0b1FsNE4yMmFHN0xKRHVxR3NGdGlxVUpLWjlOMEs5bVR5NDdSdFl3cllpUEJKRVN6enhNS3NJTXhwWGNxM0lxanVGRHc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.143/Optimus.WORQBOX_1.0.143_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWd1RDEzejI5SXZlSWFwT0VPbnoyZlVma25HMU05aW5jZGYzenZueVVlL3NCOUs1ZmZZSG93N00rYjdGTC9jUUR5ZTd5YlNPa0VBd1JtSzkxTXZtSFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwNTI0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDIKTkQvRHNRU1FFYUFJb1JlTUpodlBsVU5ycGVJNDVYSjBVUVFzb3ZiNmZQNkhVbDJvaXZMbnp3eVlpVmtGYmNaR0xialFOcmFiTktibllmdFNFZXJrQ1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.142/Optimus.WORQBOX_1.0.142_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJvanVzY0ZnY3NQZ0tKQXNqdnQ0bTgvY1hPNmduWGhSUUFvdmpTSjhWMjAreXhkenF5cTcxOGdRa0dqbDl1M3ZFTy9wc01aL1pNZ0RoR2wxT1F6OWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM3MTkzCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDMKc25EVDdqcnRBSzQyS1JEVnQ0b1FsNE4yMmFHN0xKRHVxR3NGdGlxVUpLWjlOMEs5bVR5NDdSdFl3cllpUEJKRVN6enhNS3NJTXhwWGNxM0lxanVGRHc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.143/Optimus.WORQBOX_1.0.143_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpYMTRMdnJnWHJYc2orM3MzOVd4SEpWNExpZzlZZkM5REZFbmsvZ3FxOVlwMjhLYkFJczNBWXhGbWZiOE5KdHhoRDRjbXlhN1FMTkxWc21jVHF0clFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwNTIzCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNDIKYkk0YlM0b2JIOXRiUHlSOGw4dkNJeDg2TTg4a3BSYVFPek1iMDlVTXMzNXpTMzVranBHeW5GK1I2ZGRoR0FtcU40WGhYRUlubGtaMjUvTkl3OFF6Qmc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.142/Optimus.WORQBOX_1.0.142_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW5LeUZUWjRia1FIeThDNWVwUmowcEkzN2g1M2lsWllpOGZoNHlEeXZ6MXFsbWowa29HVkd0TjRIalVOZlgxSzBoaGtnTWR4RC9UU0FZU1pGTm1rS0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjM3MTkzCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDNfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNDMKdVdRZEkrZ1ZuUHk4SG81c1dZSEdHT0EzRlZzRWdodGwrT3JWY04rcXd2ZzhnekljSEFMNkFVendmOUd5WDRvbmdCdUJxR09EUVA1M2w3MG5heEl3QWc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.143/Optimus.WORQBOX_1.0.143_x64_en-US.msi"
     }
   }
 }
