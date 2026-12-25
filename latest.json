@@ -1,19 +1,19 @@
 {
-  "version": "1.0.141",
-  "notes": "Fixes the harsh, high-pitched sound on samples: KEEP HATS is now off unless you switch it on.",
-  "pub_date": "2026-12-25T00:41:15.707Z",
+  "version": "1.0.142",
+  "notes": "Recorded pad hits no longer land early.",
+  "pub_date": "2026-12-25T06:35:59.543Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpsb2RxU2FvNUlLdllMdW16b0ZrWDJMOWU4eDJPUzNwcGZqNlUyNU5WMjZYV1ZaN1Q3Y21OQ05yL1FZWTJldkZyR2pMZ052NFZ1VkRsWmd0T2R2WEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU5MjU2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDEKelhRTnhCZU43aDlqNUFGYUVwL25Yazh2Z2NMYkp6ZDNoMnpkcGxBTFZoM2Vxa1FPT0o1bUFLWDVWL3VDeDM0MUhSK3hKRFJTUVo1THg2ejRveHN2Q1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.141/Optimus.WORQBOX_1.0.141_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWd1RDEzejI5SXZlSWFwT0VPbnoyZlVma25HMU05aW5jZGYzenZueVVlL3NCOUs1ZmZZSG93N00rYjdGTC9jUUR5ZTd5YlNPa0VBd1JtSzkxTXZtSFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwNTI0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDIKTkQvRHNRU1FFYUFJb1JlTUpodlBsVU5ycGVJNDVYSjBVUVFzb3ZiNmZQNkhVbDJvaXZMbnp3eVlpVmtGYmNaR0xialFOcmFiTktibllmdFNFZXJrQ1E9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.142/Optimus.WORQBOX_1.0.142_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpsb2RxU2FvNUlLdllMdW16b0ZrWDJMOWU4eDJPUzNwcGZqNlUyNU5WMjZYV1ZaN1Q3Y21OQ05yL1FZWTJldkZyR2pMZ052NFZ1VkRsWmd0T2R2WEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU5MjU2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDEKelhRTnhCZU43aDlqNUFGYUVwL25Yazh2Z2NMYkp6ZDNoMnpkcGxBTFZoM2Vxa1FPT0o1bUFLWDVWL3VDeDM0MUhSK3hKRFJTUVo1THg2ejRveHN2Q1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.141/Optimus.WORQBOX_1.0.141_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWd1RDEzejI5SXZlSWFwT0VPbnoyZlVma25HMU05aW5jZGYzenZueVVlL3NCOUs1ZmZZSG93N00rYjdGTC9jUUR5ZTd5YlNPa0VBd1JtSzkxTXZtSFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwNTI0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDIKTkQvRHNRU1FFYUFJb1JlTUpodlBsVU5ycGVJNDVYSjBVUVFzb3ZiNmZQNkhVbDJvaXZMbnp3eVlpVmtGYmNaR0xialFOcmFiTktibllmdFNFZXJrQ1E9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.142/Optimus.WORQBOX_1.0.142_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW5rQUJPU2w4c0Z0dVdZUDJmc1VweDJNNTV1dXdsd3RCdTduL1lZU3N3TmY0NkhsYUd2b290dzl3K1BQMTQyRytMa2trbWZzT2x0OGZLT09SL3ZSYUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTU5MjU2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNDEKTHB6dGJIOUwyZmhWVE9tQ3dWTk1LUnVlT2dDSVdzWGF2Wlp1enQ3VC9SQ2hDdnZXU3Y4ZTBjc1JaU0hINnZhUkp1NUEyV1hEUzVTazR2cjIzeW8zQkE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.141/Optimus.WORQBOX_1.0.141_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpYMTRMdnJnWHJYc2orM3MzOVd4SEpWNExpZzlZZkM5REZFbmsvZ3FxOVlwMjhLYkFJczNBWXhGbWZiOE5KdHhoRDRjbXlhN1FMTkxWc21jVHF0clFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwNTIzCWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDJfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNDIKYkk0YlM0b2JIOXRiUHlSOGw4dkNJeDg2TTg4a3BSYVFPek1iMDlVTXMzNXpTMzVranBHeW5GK1I2ZGRoR0FtcU40WGhYRUlubGtaMjUvTkl3OFF6Qmc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.142/Optimus.WORQBOX_1.0.142_x64_en-US.msi"
     }
   }
 }
