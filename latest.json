@@ -1,19 +1,19 @@
 {
-  "version": "1.0.147",
-  "notes": "Hi-hats now stay up front over kicks on OWB-12 MASTER. Live playback is quieter.",
-  "pub_date": "2026-12-27T15:29:51.652Z",
+  "version": "1.0.148",
+  "notes": "DIG now has a PROG button for progressive rock.",
+  "pub_date": "2026-12-27T16:56:02.790Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJveWZkQTY3WWJPNnBXM0k1ZlB1a1RWZUR0SlBvUHRUTElJdVE1aEFhK0hKVjUrenk4d0U3UXE4RW12MHpLRGptNitEUHR4ekFLbU1YTDBjUWpia0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg1Mzc0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDcKeG9EcFpQZS9hQXB2OWQycDZydXVhOFFkUjlldmNmRmRPVFYrUU1NQnVDaExTaW8rOU54VVZMSzFZV0drZ2N6UnRuWEd1cW1PNEI2QWRyc2xmYjRWQ1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.147/Optimus.WORQBOX_1.0.147_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWxmZUUydDNyQnNKNkp1TUxlSkxPMUNNTEQ1bDEzVFpMcnIyajdNeGQvWk1XaGtud0x5NSs2RWYrSVRnTFYzU3BqNUxibko4ZkhDdkFzTUU4K0pkdkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkwNTU2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDgKZEQ4ZTFIbU5WYWJOeHBST09aM2xrQmdqdXdmYlNNVTdndFBocC82aEY4OUM2U1pVOFM0YXVCeDhDWjFvU1V2UDBQOWw4NWNJcHRCdmN6MldBeUN1QkE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.148/Optimus.WORQBOX_1.0.148_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJveWZkQTY3WWJPNnBXM0k1ZlB1a1RWZUR0SlBvUHRUTElJdVE1aEFhK0hKVjUrenk4d0U3UXE4RW12MHpLRGptNitEUHR4ekFLbU1YTDBjUWpia0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg1Mzc0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDcKeG9EcFpQZS9hQXB2OWQycDZydXVhOFFkUjlldmNmRmRPVFYrUU1NQnVDaExTaW8rOU54VVZMSzFZV0drZ2N6UnRuWEd1cW1PNEI2QWRyc2xmYjRWQ1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.147/Optimus.WORQBOX_1.0.147_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWxmZUUydDNyQnNKNkp1TUxlSkxPMUNNTEQ1bDEzVFpMcnIyajdNeGQvWk1XaGtud0x5NSs2RWYrSVRnTFYzU3BqNUxibko4ZkhDdkFzTUU4K0pkdkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkwNTU2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNDgKZEQ4ZTFIbU5WYWJOeHBST09aM2xrQmdqdXdmYlNNVTdndFBocC82aEY4OUM2U1pVOFM0YXVCeDhDWjFvU1V2UDBQOWw4NWNJcHRCdmN6MldBeUN1QkE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.148/Optimus.WORQBOX_1.0.148_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWdKakxyemJ1WlQzQnlpNE03dWdXTS9kaCtVUTZpbnI2VXdBN00weC9rbk1lOUZDVStTdFU4SjYyc21meDVpOEkrVVhCMVdaaWo3Uy8vQTJOMjNPRmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg1Mzc0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDdfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNDcKaERTS0dLd3E3ZCtEVkZXb1o1U3J6QzQrUm5pd051dW1ybHBrWUluRXd3elNVTThGNEJqdWhZM2NKSDJtTzRoSVpmSnJKZFNkdW1lWmF5ajc2QnF3Q3c9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.147/Optimus.WORQBOX_1.0.147_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXVDNk9kQTE0bHZCWHdwMzJENnpwNlBiSFpwSkFyL3BZVk1aWHQyQSsvM0VYanB2MkdCZUlqa3ZiK0hlakYvOVp0NkovanlTaXBoblRsS21rZFpGdVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzkwNTU2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNDhfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNDgKQjkwK0hkTTd1My9mb0VJWTE2Wi9naXp6VGY3RkRXeXpxKzF2amtUL1RTa0J2cnI0R3VRWnJCSy9WSHBtS3VkZUpQTHdlM3IxT1o1VTBFa09NUzNIQnc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.148/Optimus.WORQBOX_1.0.148_x64_en-US.msi"
     }
   }
 }
