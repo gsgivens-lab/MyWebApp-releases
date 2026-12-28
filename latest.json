@@ -1,19 +1,19 @@
 {
-  "version": "1.0.150",
-  "notes": "Full DRIVE, TONE and SPACE racks on PAD FX, and a tempo for each pattern.",
-  "pub_date": "2026-12-28T00:24:43.628Z",
+  "version": "1.0.151",
+  "notes": "Shorter freezes from the saved project library.",
+  "pub_date": "2026-12-28T02:52:14.670Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW94NWlzMzFHNFZiRFdXVGEzQlVPdW5YeVExL1JkbmN3Z0NpNEpIT0FKYVlZVjUzSlRlWEN3bTlkL1FJZ2RzWFd3VzRhRjc1QlAvUnVoT3RCL016YWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE3NDc2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNTAKNGpvUjZqVXpSSXBGZERUekVFUStMLzJ2cWp0MXVEZkI2K0dJVFdtdDAvTitkYmpFa0hJQ1JQZWdJY0NSWFB6a1F6UXdxV3hXd3Q4UlZkdHFkdEo1RFE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.150/Optimus.WORQBOX_1.0.150_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpmbFNiMit0Y0VwY2tZQVZUbmJQaTR3NVJLOHhHNmd4MVBvVzljL2RXMDZXdUM5ZWpMQmpETHpWRnVLTnFsMkJKWjdXbDlNOEhhM01LN0c4ZGgwV3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI2MzE1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNTEKMjBYc3FqQ1NVRjh2VzBJeUszTkgyZ3lvL2FJVkVNeDRuRGF1ZGFyM2tlM2FvQkdxSEh6eXlBamhOc2V0YjdrMnhKK3hXdmJYandpSUFkOERFL3I1QVE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.151/Optimus.WORQBOX_1.0.151_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW94NWlzMzFHNFZiRFdXVGEzQlVPdW5YeVExL1JkbmN3Z0NpNEpIT0FKYVlZVjUzSlRlWEN3bTlkL1FJZ2RzWFd3VzRhRjc1QlAvUnVoT3RCL016YWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE3NDc2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNTAKNGpvUjZqVXpSSXBGZERUekVFUStMLzJ2cWp0MXVEZkI2K0dJVFdtdDAvTitkYmpFa0hJQ1JQZWdJY0NSWFB6a1F6UXdxV3hXd3Q4UlZkdHFkdEo1RFE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.150/Optimus.WORQBOX_1.0.150_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNWpmbFNiMit0Y0VwY2tZQVZUbmJQaTR3NVJLOHhHNmd4MVBvVzljL2RXMDZXdUM5ZWpMQmpETHpWRnVLTnFsMkJKWjdXbDlNOEhhM01LN0c4ZGgwV3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI2MzE1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNTEKMjBYc3FqQ1NVRjh2VzBJeUszTkgyZ3lvL2FJVkVNeDRuRGF1ZGFyM2tlM2FvQkdxSEh6eXlBamhOc2V0YjdrMnhKK3hXdmJYandpSUFkOERFL3I1QVE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.151/Optimus.WORQBOX_1.0.151_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXBZTGxJd1VKZjFqcnJZNExpaWJCdUhSdWI0UGhSUkJlTDA5ekM1OExJclVxa2FWaWtGQTN5UFFZcGNBYnlPWWFsSHE2WXo3dGwvN0s5eVFhUHAwdVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE3NDc2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTBfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNTAKOHp0YURobVQ5OFYzdS9TVEZReVNMTjV1YUM4L21ldXhJNk5wZzVmK0lqbUJFNXZGaWdaeEVvRkhQYU9nSXByczRWd3VFL0U5ZUJ6aEJIUURwSkFmQXc9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.150/Optimus.WORQBOX_1.0.150_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW1QVTBuVjlwbXZOWnVSY0dTajJLK1BXK0JvUTUvUENmcXprZk9oLzQ4TmIxWUNDSzdIMjJXQ0Y3RTJGaGpidzdLRGRMRHp6MXNMQ0NoZjMyRWdxMFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI2MzE1CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNTEKZEwvSXhDbVJHRDdCYXZ2QUtkVlRDL2sxaHRzYXV2NUFPK1UrMGJHMmYrOHV3Tld3T3N4bU8xUmY1c3FBaUR3dFAzWWwvNktuZkZFaWJ5WjlIZVFuRHc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.151/Optimus.WORQBOX_1.0.151_x64_en-US.msi"
     }
   }
 }
