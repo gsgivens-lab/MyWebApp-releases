@@ -1,19 +1,19 @@
 {
-  "version": "1.0.156",
-  "notes": "Your project list shows up sooner after launch",
-  "pub_date": "2026-12-31T23:24:03.467Z",
+  "version": "1.0.157",
+  "notes": "DIG adds a Chinese folk crate",
+  "pub_date": "2027-01-01T09:32:48.686Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJQM0x2RVlUUDlCbFRXWTYyTEUzSXUyNkJyZ1grVi9BZzgxUHZVMUFJbUhEMnRPcEk4OVFCeGFGODlrK1J4VDU0TTZIbk02L3NYNGZobGpNOFBSZmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU5NDM2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNTYKcHYzVXBvN3RjOVBFa1JJVGFOYzBENlAyZzlVK0FVY3VxTGRIUXRBK2F2WkU1cVBDVzBySkEzQ2JqSE05blJDdHBBSEs4RjE2bE4rOG5IMTFTRnF3QkE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.156/Optimus.WORQBOX_1.0.156_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW05RVVEaXl6cjZsd2JoT09VczBpcnBPVkY1RUFTSTdwVm1mUVFxRkdaQncrYXFXelE4Qy93Z2Z4YkZNdGR1N043SHNVUU80Ym1jSkdPQTJRTnJMRFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk1OTM0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNTcKTzlERXZqOEdPRWNxVGFrR3hNSWtsMG1vZTFlaW5SZ2hncXJhSno4bWRHNnduMzRjdzNkTkVBM2ZBcndBVEJFVkxvaFpPaU9yRUxkSmdzeXRkbDl1Qmc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.157/Optimus.WORQBOX_1.0.157_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNXJQM0x2RVlUUDlCbFRXWTYyTEUzSXUyNkJyZ1grVi9BZzgxUHZVMUFJbUhEMnRPcEk4OVFCeGFGODlrK1J4VDU0TTZIbk02L3NYNGZobGpNOFBSZmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU5NDM2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNTYKcHYzVXBvN3RjOVBFa1JJVGFOYzBENlAyZzlVK0FVY3VxTGRIUXRBK2F2WkU1cVBDVzBySkEzQ2JqSE05blJDdHBBSEs4RjE2bE4rOG5IMTFTRnF3QkE9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.156/Optimus.WORQBOX_1.0.156_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW05RVVEaXl6cjZsd2JoT09VczBpcnBPVkY1RUFTSTdwVm1mUVFxRkdaQncrYXFXelE4Qy93Z2Z4YkZNdGR1N043SHNVUU80Ym1jSkdPQTJRTnJMRFFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk1OTM0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNTcKTzlERXZqOEdPRWNxVGFrR3hNSWtsMG1vZTFlaW5SZ2hncXJhSno4bWRHNnduMzRjdzNkTkVBM2ZBcndBVEJFVkxvaFpPaU9yRUxkSmdzeXRkbDl1Qmc9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.157/Optimus.WORQBOX_1.0.157_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW1SWGxXUnZuZXhpWDFUaG54QlRFMVJ6L1c3M1E4UW96dlVvTVM4Z3d3ZFB0T3p6WTh1VDZuV3RnaXhDZ0dmV1dJTEN5S1VpUEVGVjUxYWJicEpsTVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU5NDM2CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTZfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNTYKbmdlUnhmNjdTZytTVndkVE95Uk1JUkEyKzNYL2dOblRUejdkNzA4cnhZU0RpYlRRb2xFMTIzb2wzdHhoS3preTZ3OHBsZGRIYTNndkZ2ZTNMNkxTQ1E9PQo=",
-      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.156/Optimus.WORQBOX_1.0.156_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUkZabHpQTENwNW1pZEszNzFBUm9OQjM5MitOSnBRSCtWTFcwa1pMRTJ2T3FEeCtHazd6OStBUzR2dVQ1cnVVN0d2YUcxRzNEcFpFYithTUlZUllzOTVBMzc0L3BIVUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk1OTM0CWZpbGU6T3B0aW11cyBXT1JRQk9YXzEuMC4xNTdfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjEuMC4xNTcKMEVwTHZpZWkyR1dwb2JDdEs5cTBTWFVXNFQzWG1aLzBXTDY2bkRCMG8ydXhtbDZmOVdybnFHVENGRnUyT3dkRDRoY1lnSnBRZ0V4QWl0MFc0ODBCRFE9PQo=",
+      "url": "https://github.com/gsgivens-lab/MyWebApp-releases/releases/download/desktop-v1.0.157/Optimus.WORQBOX_1.0.157_x64_en-US.msi"
     }
   }
 }
